@@ -1,0 +1,18 @@
+{
+  "conatcts": [
+    {
+      "id": "1",
+      "name": "Jitesh",
+      "email": "wdijwo@oisj.com",
+      "UserId": "1"
+    }
+  ],
+  "Users": [
+    {
+      "id": "1",
+      "name": "Jitesh1",
+      "email": "wdi12o@oisj.com",
+      "Password": "1233"
+    }
+  ]
+}
